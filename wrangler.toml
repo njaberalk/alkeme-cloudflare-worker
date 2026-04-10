@@ -1,0 +1,13 @@
+name = "alkeme-microsite-router"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+
+# Route configuration for alkemeins.com
+# Requires alkemeins.com to be added as a zone in Cloudflare
+routes = [
+  { pattern = "alkemeins.com/trucking/*", zone_name = "alkemeins.com" },
+  { pattern = "alkemeins.com/towing/*", zone_name = "alkemeins.com" },
+  { pattern = "alkemeins.com/hospitality/*", zone_name = "alkemeins.com" },
+  { pattern = "alkemeins.com/construction/*", zone_name = "alkemeins.com" },
+  { pattern = "alkemeins.com/cannabis/*", zone_name = "alkemeins.com" },
+]
